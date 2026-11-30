@@ -412,5 +412,8 @@ Planning with the learned model is as safe as planning with the true physics. MP
 - Gazebo / AirSim worlds with real camera images for the detector
 - Hardware tests with Crazyflie or PX4 drones
 
+## Note
+- It may be changed for other robotics in future if needed so 😒
+
 ## Author
 **Yuvraj Gupta**
