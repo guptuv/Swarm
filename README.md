@@ -418,7 +418,9 @@ Planning with the learned model is as safe as planning with the true physics. MP
 - Hardware tests with Crazyflie or PX4 drones
 
 ## Note
-- It may be changed for other robotics in future if needed so 😒
+- It may be changed for other robotics in future if needed so 😒😒😒
 
 ## Author
 **Yuvraj Gupta**
+
+
