@@ -5,6 +5,13 @@
 
 A Python simulator for multi-drone swarms covering the core problems of swarm robotics — from classic Boids to multi-agent reinforcement learning, graph neural networks and deep-learning perception:
 
+<!-- <h3 style="color: red;">Development Notes</h3> -->
+### Development Notes
+
+![Status](https://img.shields.io/badge/Status%20-red)
+
+This repository is currently under active development, with its primary focus on **Aerial Robotics**, particularly drone-based systems and related technologies. The codebase is being developed and maintained with aerial robotics applications in mind, and may be extended to support additional robotic platforms and applications in the future.
+
 | Area | What is implemented |
 |---|---|
 | Collective motion | Boids flocking (separation, alignment, cohesion) |
