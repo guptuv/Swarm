@@ -3,7 +3,7 @@
 [![tests](https://github.com/guptuv/drone-swarm-robotics/actions/workflows/tests.yml/badge.svg)](https://github.com/guptuv/drone-swarm-robotics/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A Python simulator for multi-drone swarms covering the core problems of swarm robotics — from classic Boids to multi-agent reinforcement learning, graph neural networks and deep-learning perception:
+A Python simulator for multi-drone swarms covering the core problems of swarm robotics — from classic Boids to multi-agent reinforcement learning, graph neural networks and deep-learning perception:-
 
 <!-- <h3 style="color: red;">Development Notes</h3> -->
 ![Status](https://img.shields.io/badge/Status%20-red)
